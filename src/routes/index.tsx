@@ -13,7 +13,7 @@ import hvac from "@/assets/service-hvac.jpg";
 import oilgas from "@/assets/service-oilgas.jpg";
 import cad from "@/assets/cap-cad.jpg";
 import automation from "@/assets/cap-automation.jpg";
-import team from "@/assets/about-team.jpg";
+import team from "@/assets/about-team-mfr.webp";
 
 export const Route = createFileRoute("/")({
   component: HomePage,
