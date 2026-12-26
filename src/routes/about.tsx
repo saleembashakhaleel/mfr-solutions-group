@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout, PageHero } from "@/components/site/SiteLayout";
 import { useT } from "@/i18n/I18nProvider";
-import team from "@/assets/about-team.jpg";
+import team from "@/assets/about-team-mfr.webp";
 
 export const Route = createFileRoute("/about")({
   component: AboutPage,
